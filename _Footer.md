@@ -1,1 +1,1 @@
-http://hanabotchat.gearhostpreview.com/Library.php
+http://hanabotchat.gearhostpreview.com/

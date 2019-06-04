@@ -11,6 +11,3 @@ Example load file in ini.lua
 `print("Hello world")`
 
 When enable plugin will print text 'Hello world' in console
-
-
-http://hanabotchat.gearhostpreview.com/index3.php

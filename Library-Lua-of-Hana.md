@@ -7,7 +7,7 @@ Example load file in ini.lua
 
 `loadfile("Test.lua")`
 
-`Test.lua`
+## Test.lua
 
 `print("Hello world")`
 

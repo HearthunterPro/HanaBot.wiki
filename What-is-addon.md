@@ -14,4 +14,4 @@ final step: create your code.
 Export to jar file move to folder plugin\Hanabot\lib\
 When run plugin will show Load Addon.
 
-see Main.class AddonMoney.jar
+see [Main.class](https://pastebin.com/7KyvMS3s) AddonMoney.jar

@@ -5,9 +5,9 @@ HanaBotChat is a Plugin Minecraft,which can be programmed by Lua. It takes ideas
 using the programming language together to be able to do many more things.
 
 
- Create and Edit System by yourself 
- Create Addon by yourself 
- Use system be programmed lua 
+*  Create and Edit System by yourself 
+*  Create Addon by yourself 
+*  Use system be programmed lua 
 
 This plugin make for?
 Use for players who are relaxed, clear and lonely

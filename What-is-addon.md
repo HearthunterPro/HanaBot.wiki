@@ -11,7 +11,7 @@ step 5: new file in project -> addonhana.txt and write in file.
 3. author: (your name)
 final step: create your code.
 
-Export to jar file move to folder plugin\Hanabot\lib\.
+Export to jar file move to folder plugin\Hanabot\lib\
 When run plugin will show Load Addon.
 
 see Main.class AddonMoney.jar

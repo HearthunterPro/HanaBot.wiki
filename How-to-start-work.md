@@ -11,3 +11,5 @@ Example load file in ini.lua
 `print("Hello world")`
 
 When enable plugin will print text 'Hello world' in console
+
+## see more in link.
